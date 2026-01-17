@@ -1,0 +1,8 @@
+{
+  "name": "GHPS INDORE",
+  "description": "A comprehensive school management portal for Guru Harkrishan Public School featuring role-based dashboards for Admin, Principal, Teachers, Parents, and Students.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
